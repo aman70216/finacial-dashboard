@@ -9,4 +9,4 @@ A responsive financial dashboard built with **Next.js + TailwindCSS**.
 - PDF export support
 
 ## 📸 Preview
-![Dashboard Screenshot](./Screenshot/screenshot.png)
+![Dashboard Screenshot](./public/screenshot.png)
