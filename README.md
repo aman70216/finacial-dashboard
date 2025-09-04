@@ -1,12 +1,13 @@
-# 📊 Financial Dashboard
+# Financial Dashboard
+
 
 A responsive financial dashboard built with **Next.js + TailwindCSS**.
 
-## 🚀 Features
+## Features
 - Dark theme (grey/black)
 - AUM & SIP tracking
 - Interactive charts
 - PDF export support
 
-## 📸 Preview
+## Preview
 ![Dashboard Screenshot](./public/screenshot.png)
